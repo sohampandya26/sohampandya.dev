@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>soham pandya — security researcher &amp; developer</title>
+<meta name="description" content="Soham Pandya — Security Researcher &amp; Developer. CTFs, web development, and everything in between.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23ff2e2e%22>&gt;</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="scanlines" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- ============ TERMINAL FRAME ============ -->
+<div class="crt">
+
+  <!-- Titlebar -->
+  <header class="titlebar">
+    <div class="titlebar-left">
+      <span class="dot dot-red"></span>
+      <span class="dot dot-grey"></span>
+      <span class="dot dot-white"></span>
+      <span class="titlebar-path">soham@sohampandya:~$</span>
+    </div>
+    <nav class="titlebar-nav" id="site-nav">
+      <button class="nav-link" data-target="#about">cd about</button>
+      <button class="nav-link" data-target="#skills">cat skills</button>
+      <button class="nav-link" data-target="#projects">ls projects/</button>
+      <button class="nav-link" data-target="#ctf">./ctf --stats</button>
+      <button class="nav-link" data-target="#contact">connect</button>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="prompt-line boot-line" data-line="0">initializing session<span class="dots">...</span></p>
+      <p class="prompt-line boot-line" data-line="1">loading identity<span class="dots">...</span> <span class="ok">[OK]</span></p>
+      <p class="prompt-line boot-line" data-line="2">soham@sohampandya:~$ <span class="type-target" id="whoami-cmd"></span></p>
+
+      <div class="hero-output" id="hero-output">
+        <h1 class="hero-name">SOHAM<span class="accent">_</span>PANDYA</h1>
+        <p class="hero-role"><span class="bracket">[</span>Security Researcher <span class="plus">+</span> Developer<span class="bracket">]</span></p>
+        <p class="hero-tag">Breaking things to understand them. Building things to fix what's broken.</p>
+
+        <div class="hero-meta">
+          <span class="meta-item">based in Ahmedabad, India</span>
+          <span class="meta-sep">//</span>
+          <span class="meta-item">Computer Engineering</span>
+          <span class="meta-sep">//</span>
+          <span class="meta-item">est. curiosity: ongoing</span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">./view_projects</a>
+          <a href="#contact" class="btn btn-ghost">./contact_me</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">scroll <span>▾</span></div>
+  </section>
+
+  <!-- ============ QUOTE / MOTD ============ -->
+  <section class="motd">
+    <div class="motd-box">
+      <p class="motd-tag">/* message of the day */</p>
+      <blockquote class="motd-quote">
+        “Man can do what he wills, but he cannot will what he wills.”
+      </blockquote>
+      <p class="motd-author">— Arthur Schopenhauer</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <p class="section-cmd">soham@sohampandya:~$ cat about.md</p>
+    <h2 class="section-title">01 <span class="accent">/</span> about</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a Computer Engineering student who spends equal time on both sides of the fence — writing code, and figuring out how it breaks. What started as curiosity about how systems fail turned into a habit of picking things apart: web apps, networks, CTF boxes, whatever's in front of me.</p>
+        <p>On the development side, I build practical, real-world projects — from full websites to small tools — with a focus on clean, working output over hype. On the security side, I spend time in labs and challenge rooms, exploring reconnaissance, OSINT, and how attackers actually think, so I can build things that hold up against that thinking.</p>
+        <p>I don't believe in knowing one thing well and ignoring the rest. The best builders understand how their own work can be attacked, and the best breakers understand how hard the build actually was. I'm trying to live in both rooms at once.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-row"><span class="k">role</span><span class="v">Security Researcher + Developer</span></div>
+        <div class="about-card-row"><span class="k">focus</span><span class="v">Web Dev · AppSec · OSINT</span></div>
+        <div class="about-card-row"><span class="k">status</span><span class="v"><span class="pulse-dot"></span>currently learning &amp; building</span></div>
+        <div class="about-card-row"><span class="k">location</span><span class="v">Ahmedabad, Gujarat, IN</span></div>
+        <div class="about-card-row"><span class="k">domain</span><span class="v">sohampandya.dev</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section" id="skills">
+    <p class="section-cmd">soham@sohampandya:~$ cat skills.txt</p>
+    <h2 class="section-title">02 <span class="accent">/</span> skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-col">
+        <h3 class="skill-col-title"><span class="accent">&gt;</span> security</h3>
+        <ul class="skill-list">
+          <li>Reconnaissance &amp; OSINT</li>
+          <li>Web Application Security fundamentals</li>
+          <li>CTF challenges (TryHackMe)</li>
+          <li>Malware analysis exposure (CAPEv2)</li>
+          <li>Phishing simulation &amp; awareness (zphisher)</li>
+          <li>Threat intel basics (bearded-avenger / CIF)</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3 class="skill-col-title"><span class="accent">&gt;</span> development</h3>
+        <ul class="skill-list">
+          <li>HTML5 / CSS3 / JavaScript</li>
+          <li>Responsive, from-scratch UI builds</li>
+          <li>Git &amp; GitHub workflows</li>
+          <li>Python scripting</li>
+          <li>Data structures &amp; algorithms (LeetCode)</li>
+          <li>Debugging real, deployed projects</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3 class="skill-col-title"><span class="accent">&gt;</span> tools</h3>
+        <ul class="skill-list">
+          <li>Linux / command-line environments</li>
+          <li>VS Code</li>
+          <li>Git / GitHub</li>
+          <li>Burp-style intercepting proxies</li>
+          <li>TryHackMe labs</li>
+          <li>Discord / async collaboration</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <p class="section-cmd">soham@sohampandya:~$ ls -la projects/</p>
+    <h2 class="section-title">03 <span class="accent">/</span> projects</h2>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-lang lang-html">HTML</span>
+          <span class="project-status">public</span>
+        </div>
+        <h3 class="project-name">GoTravellers</h3>
+        <p class="project-desc">A full travel &amp; tourism website — browsing destinations, clean layout, built end-to-end from scratch to sharpen front-end fundamentals.</p>
+        <a class="project-link" href="https://github.com/sohampandya26/GoTravellers" target="_blank" rel="noopener noreferrer">view_source →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-lang lang-html">HTML</span>
+          <span class="project-status">public</span>
+        </div>
+        <h3 class="project-name">sohampandya-demo</h3>
+        <p class="project-desc">My first-ever git repository — the starting commit of everything. Kept public as a marker of where this all began.</p>
+        <a class="project-link" href="https://github.com/sohampandya26/sohampandya-demo" target="_blank" rel="noopener noreferrer">view_source →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-lang lang-py">PYTHON</span>
+          <span class="project-status">lab</span>
+        </div>
+        <h3 class="project-name">OSINT / Recon Toolkit</h3>
+        <p class="project-desc">Hands-on work with username-recon tooling (Sherlock) — mapping how OSINT actually finds a footprint across the web.</p>
+        <a class="project-link" href="https://github.com/sohampandya26/sherlock" target="_blank" rel="noopener noreferrer">view_source →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-lang lang-py">PYTHON</span>
+          <span class="project-status">lab</span>
+        </div>
+        <h3 class="project-name">Malware Analysis Lab</h3>
+        <p class="project-desc">Exploring CAPEv2 for malware configuration &amp; payload extraction — understanding the offense to build better defense.</p>
+        <a class="project-link" href="https://github.com/sohampandya26/CAPEv2" target="_blank" rel="noopener noreferrer">view_source →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-lang lang-html">PHISHING</span>
+          <span class="project-status">lab</span>
+        </div>
+        <h3 class="project-name">Phishing Simulation Study</h3>
+        <p class="project-desc">Educational teardown of phishing template tooling (zphisher) — studied strictly to understand and defend against social-engineering attacks.</p>
+        <a class="project-link" href="https://github.com/sohampandya26/zphisher" target="_blank" rel="noopener noreferrer">view_source →</a>
+      </article>
+
+      <article class="project-card project-card-more">
+        <div class="project-head">
+          <span class="project-lang lang-more">MORE</span>
+        </div>
+        <h3 class="project-name">14 repos, 1 profile</h3>
+        <p class="project-desc">This is a slice. The full commit history, forks, and experiments live on GitHub.</p>
+        <a class="project-link" href="https://github.com/sohampandya26?tab=repositories" target="_blank" rel="noopener noreferrer">view_all_repos →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ CTF / STATS ============ -->
+  <section class="section" id="ctf">
+    <p class="section-cmd">soham@sohampandya:~$ ./ctf --stats</p>
+    <h2 class="section-title">04 <span class="accent">/</span> ctf &amp; competitive coding</h2>
+
+    <div class="stats-grid">
+      <a class="stat-card" href="https://tryhackme.com/p/Cybersoham" target="_blank" rel="noopener noreferrer">
+        <span class="stat-icon">▲</span>
+        <h3>TryHackMe</h3>
+        <p>Cybersoham</p>
+        <span class="stat-link">open profile →</span>
+      </a>
+      <a class="stat-card" href="https://leetcode.com/u/soham-pandya" target="_blank" rel="noopener noreferrer">
+        <span class="stat-icon">{ }</span>
+        <h3>LeetCode</h3>
+        <p>soham-pandya</p>
+        <span class="stat-link">open profile →</span>
+      </a>
+      <a class="stat-card" href="https://github.com/sohampandya26" target="_blank" rel="noopener noreferrer">
+        <span class="stat-icon">⌥</span>
+        <h3>GitHub</h3>
+        <p>14 repositories</p>
+        <span class="stat-link">open profile →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-contact" id="contact">
+    <p class="section-cmd">soham@sohampandya:~$ ./connect --to soham</p>
+    <h2 class="section-title">05 <span class="accent">/</span> contact</h2>
+
+    <div class="contact-grid">
+      <div class="contact-direct">
+        <a class="contact-line" href="mailto:sohampandya1910@gmail.com">
+          <span class="k">email</span><span class="v">sohampandya1910@gmail.com</span>
+        </a>
+        <a class="contact-line" href="tel:+919586041126">
+          <span class="k">phone</span><span class="v">+91 95860 41126</span>
+        </a>
+      </div>
+
+      <div class="contact-socials">
+        <a class="social-link" href="https://github.com/sohampandya26" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">github</span><span class="social-handle">/sohampandya26</span>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/soham-pandya" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">linkedin</span><span class="social-handle">/in/soham-pandya</span>
+        </a>
+        <a class="social-link" href="https://x.com/SohamPandya19" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">x / twitter</span><span class="social-handle">@SohamPandya19</span>
+        </a>
+        <a class="social-link" href="https://tryhackme.com/p/Cybersoham" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">tryhackme</span><span class="social-handle">Cybersoham</span>
+        </a>
+        <a class="social-link" href="https://leetcode.com/u/soham-pandya" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">leetcode</span><span class="social-handle">soham-pandya</span>
+        </a>
+        <a class="social-link" href="https://discordapp.com/users/1305916185396772946" target="_blank" rel="noopener noreferrer">
+          <span class="social-label">discord</span><span class="social-handle">user id · 1305916185396772946</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer-quote">"Man can do what he wills, but he cannot will what he wills." — A. Schopenhauer</p>
+    <p class="footer-meta">soham@sohampandya:~$ echo $DOMAIN <span class="accent">// sohampandya.dev</span></p>
+    <p class="footer-copy">© <span id="year"></span> Soham Pandya. Built from scratch, one terminal at a time.</p>
+  </footer>
+
+</div><!-- /.crt -->
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
