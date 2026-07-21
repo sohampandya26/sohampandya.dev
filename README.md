@@ -2,7 +2,7 @@
 
 A terminal-inspired portfolio for **Soham Pandya** — Security Researcher + Developer.
 
-🔗 Live: https://sohampandya.dev
+🔗 Live: https://sohampandya-dev.vercel.app/
 
 ## Folder structure
 ```
